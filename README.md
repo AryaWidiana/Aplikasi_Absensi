@@ -1,16 +1,19 @@
-# flutter_application_1
+📱 Aplikasi Absensi Flutter
 
-A new Flutter project.
+Aplikasi absensi berbasis Flutter yang terhubung langsung dengan API Pak Buda untuk memastikan proses presensi berjalan cepat, akurat, dan otomatis.
 
-## Getting Started
+✨ Fitur Utama
 
-This project is a starting point for a Flutter application.
+Input Data Lengkap: Nama, NIM, Kelas, Jenis Kelamin, dan Device.
 
-A few resources to get you started if this is your first Flutter project:
+Integrasi API: Data absensi langsung dikirim dan divalidasi melalui API.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Respons Interaktif:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Pop-up Success saat absensi berhasil.
+
+Pop-up Error bila terjadi kesalahan seperti data tidak valid atau koneksi gagal.
+
+🎯 Tujuan
+
+Menyediakan sistem absensi yang sederhana, ringan, dan mudah digunakan oleh mahasiswa maupun dosen, dengan pengalaman UI yang bersih dan responsif.
